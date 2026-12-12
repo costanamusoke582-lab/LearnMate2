@@ -1,0 +1,310 @@
+# P6
+
+## English
+- World of work
+- Occupations and professions
+- Tools and places of work
+- Debating
+- Motions, proposers and opposers
+- Rules of formal debating
+- Safety on the road
+- Road signs and traffic rules
+- Causes and prevention of road accidents
+- Traffic dangers
+- Grammar and vocabulary
+- Reading and comprehension
+- Composition writing
+- Family relationships
+- Extended family members
+- Family tree and kinship terms
+- Carpentry
+- Carpentry tools and their uses
+- Making furniture and wooden items
+- Tailoring
+- Tailoring tools and materials
+- Making and mending clothes
+- Baking
+- Ingredients and baking equipment
+- Steps in baking
+- Keeping animals
+- Domestic animals and their care
+- Hotels
+- Hotel facilities and services
+- Ordering food and menu vocabulary
+- Using a dictionary
+- Alphabetical order and guide words
+- Finding meanings, spellings and pronunciations
+- Elections
+- Electoral processes and positions
+- Voting procedures and leadership qualities
+- Guided and free composition writing
+
+## Mathematics
+- Set concepts
+- Finite and infinite sets
+- Equivalent, equal and disjoint sets
+- Venn diagrams (two sets)
+- Finding number of elements in sets
+- Application of sets in problem solving
+- Whole numbers
+- Place value and values up to millions
+- Reading and writing numbers in words and figures
+- Rounding off whole numbers
+- Roman numerals up to M (1000)
+- Operations on whole numbers
+- Addition, subtraction, multiplication and division
+- Mixed operations (BODMAS)
+- Number bases (Base two, five, eight and ten)
+- Patterns and sequences
+- Divisibility tests (2, 3, 4, 5, 6, 8, 9, 10)
+- Prime and composite numbers
+- Prime factorisation, LCM and GCF
+- Square numbers and square roots
+- Fractions
+- Operations on fractions
+- Decimals
+- Place value of decimals
+- Operations on decimals
+- Converting fractions to decimals and vice versa
+- Ratios and proportions
+- Direct and inverse proportion
+- Percentages
+- Finding percentage of quantities
+- Profit, loss and simple interest
+- Data handling
+- Collecting and organising data
+- Frequency tables and tally marks
+- Bar graphs, line graphs and pie charts
+- Mean, median, mode and range
+- Probability
+- Simple probability experiments
+- Money
+- Ugandan and foreign currencies
+- Currency conversion (buying and selling rates)
+- Shopping bills and budgets
+- Distance, time and speed
+- Conversion of time (12-hour and 24-hour clock)
+- Calculating speed, distance and time
+- Travel graphs (distance-time graphs)
+- Length, mass and capacity
+- Perimeter of polygons and circles (circumference)
+- Area of triangles, quadrilaterals, trapeziums and circles
+- Total surface area of cubes and cuboids
+- Volume of cubes, cuboids and cylinders
+- Capacity (litres and millilitres)
+- Lines, angles and geometrical figures
+- Parallel and perpendicular lines
+- Angle properties (complementary, supplementary, vertically opposite)
+- Angles on parallel lines
+- Interior and exterior angles of polygons
+- Geometrical construction using a ruler and pair of compasses
+- Pythagoras theorem
+- Integers
+- Ordering and comparing integers
+- Addition, subtraction, multiplication and division of integers
+- Application of integers
+- Algebra
+- Collecting like terms
+- Substitution in algebraic expressions
+- Solving simple linear equations and inequalities
+
+## Science
+- World of living things: Classification of animals
+- Vertebrates (mammals, birds, reptiles, amphibians, fish)
+- Invertebrates (arthropods, molluscs, worms, sponges)
+- Characteristics and adaptations of animal groups
+- Sound energy
+- Sources of sound
+- How sound travels (media of transmission)
+- Pitch, volume and frequency
+- Echoes and reflection of sound
+- The human ear (structure, functions and care)
+- Circulatory system
+- Components of blood and their functions
+- Blood vessels (arteries, veins, capillaries)
+- Structure and working of the human heart
+- Blood circulation and heart diseases
+- Alcohol, smoking and drugs in society
+- Types of alcohol and methods of production
+- Effects of alcohol, tobacco and drugs on the body
+- Life skills to safeguard against drug abuse
+- Classification of plants
+- Flowering plants (monocotyledons and dicotyledons)
+- Non-flowering plants (ferns, mosses, conifers, fungi/algae)
+- Seed dispersal and germination
+- Keeping cattle
+- Types and breeds of cattle
+- Management practices (feeding, housing, breeding, milking)
+- Cattle diseases and parasites
+- Products and importance of cattle
+- Resources in the environment
+- Renewable and non-renewable resources
+- Rocks and minerals
+- Conservation of environmental resources
+- The respiratory system
+- Parts of the human respiratory system
+- Mechanism of breathing (inhalation and exhalation)
+- Gaseous exchange in the lungs
+- Respiratory diseases and care of the respiratory system
+- Science at home and in our community: Preparation of clean and safe water
+- Sources of water
+- Methods of making water safe (boiling, filtration, decantation, chlorination)
+- Water impurities and waterborne diseases
+- Accidents and first aid
+- Common accidents (burns, scalds, fractures, poisoning, drowning, fainting)
+- First aid kit components and their uses
+- First aid administration for common injuries
+- Sanitation
+- Proper waste disposal and latrine construction
+- Vector control and community hygiene
+- The reproductive system
+- Growth and development (puberty and adolescence)
+- Male and female reproductive organs
+- Fertilisation, pregnancy and antenatal care
+- Teenage pregnancy and sexually transmitted infections (STIs)
+
+## Social Studies
+- East African Community (EAC)
+- Location and member countries of East Africa
+- Historical background of the East African Community
+- Revival and objectives of the EAC
+- Organs and symbols of the EAC
+- Physical features of East Africa
+- Formation of mountains, rift valleys, lakes and plateaus
+- Influence of physical features on human activities
+- Climate of East Africa
+- Climatic regions of East Africa
+- Factors affecting climate in East Africa
+- Influence of climate on human activities
+- Vegetation of East Africa
+- Types and distribution of vegetation
+- Wildlife conservation and tourism in East Africa
+- The people of East Africa
+- Major ethnic groups (Bantu, Nilotes, Cushites, Plain and Highland Nilotes)
+- Cradleland, migration routes and settlement patterns
+- Political, social and economic organisation of pre-colonial societies
+- Early visitors to East Africa
+- Arab and Persian traders (long-distance trade)
+- European explorers and their discoveries
+- Christian missionaries and their contributions
+- Colonial rule in East Africa
+- Scramble and partition of East Africa
+- Establishment of colonial rule in Uganda, Kenya and Tanzania
+- Colonial administrative systems (indirect and direct rule)
+- Resistance and collaboration in East Africa
+- The road to independence in East Africa
+- Rise of nationalism and political parties
+- Key nationalist leaders in Uganda, Kenya and Tanzania
+- Attainment of independence in East African countries
+- Post-independence challenges and achievements
+- Responsible living in the East African environment
+- Environmental degradation (causes and effects)
+- Sustainable use of resources and environmental conservation
+- Transport and communication in East Africa
+- Major transport networks (roads, railways, waterways, airways, pipelines)
+- Modern communication systems
+- Challenges facing transport and communication in East Africa
+
+## Local Language
+- Occupations and economic activities
+- Vocabulary related to community work and trades
+- Proverbs and wise sayings
+- Interpreting and applying proverbs in daily life
+- Formal and informal speaking
+- Giving speeches and debates in the local language
+- Folktales, legends and myths
+- Oral literature and cultural storytelling
+- Comprehension and summary writing
+- Reading passages and answering comprehension questions
+- Grammar and sentence construction
+- Tenses, punctuation and parts of speech
+- Environmental conservation and hygiene
+- Vocabulary on sanitation and protecting nature
+- Creative writing
+- Writing stories, poems and dialogues
+- Official and friendly letters
+- Format and language of letters in the local language
+
+## Christian Religious Education
+- God created me
+- Uniqueness and talents of individuals
+- Self-awareness and self-esteem
+- Evil and suffering
+- Causes and forms of suffering in the world
+- Christian response to suffering and helping the needy
+- God calls His people
+- Examples of people God called (Abraham, Moses, Samuel, the Disciples)
+- Responding to God's call today
+- Christ is the answer
+- Jesus' concern for the suffering and outcasts
+- Forgiveness and reconciliation
+- Christ's death and resurrection
+- Events of Holy Week (Palm Sunday, Last Supper, Crucifixion, Resurrection)
+- Significance of Jesus' death and resurrection to Christians
+- The Spirit makes us free
+- Fruits and gifts of the Holy Spirit
+- Christian freedom and responsibility
+- The Spirit helps us to use His gifts
+- Serving others in the Church and community
+- Teamwork and unity in the body of Christ
+- Strengthened by the Spirit we accept the events of life
+- Coping with success, failure, sickness and bereavement
+- Courage and perseverance in faith
+- Praying in the Spirit
+- Types and importance of prayer
+- The Lord's Prayer and liturgical worship
+
+## Islamic Religious Education
+- Reading from the Qur'an: Surat Al-Fil and Surat Al-Quraish
+- Hadith: Cleanliness and purity (Taharah)
+- Tawhid: Belief in Allah's Angels and Holy Books
+- Fiqh: Nullifiers of Wudhu and Tayammum (dry ablution)
+- History of Islam: The Hijrah (migration from Makkah to Madinah)
+- Reading from the Qur'an: Surat Al-Ma'un and Surat Al-Humazah
+- Hadith: Respect for parents and elders
+- Tawhid: Belief in Allah's Prophets and Messengers
+- Fiqh: Congregational prayers (Salat Al-Jama'ah) and Friday prayer (Jumu'ah)
+- History of Islam: Major battles in early Islam (Badr, Uhud and Khandaq)
+- Reading from the Qur'an: Surat Al-Takathur and Surat Al-Asr
+- Hadith: Honesty, trustworthiness and avoiding backbiting
+- Tawhid: Divine Decree and Predestination (Al-Qadar)
+- Fiqh: Zakat recipients and Sadaqah (voluntary charity)
+- History of Islam: Conquest of Makkah and the Farewell Pilgrimage (Hajjatul Wada)
+
+## Creative Arts and Physical Education
+- Notation and sight singing (sol-fa notation)
+- Voice training and choral singing
+- Composing topical songs
+- African traditional musical instruments (classification)
+- Creative and traditional dances of East Africa
+- Choreography and dance formations
+- Dramatic techniques (mime, monologue and dialogue)
+- Stage management and costume design
+- Musical drama and plays on social themes
+- Playing melodic and percussion instruments
+- Ensemble performances
+- Adjudication and appreciation of performances
+- Gymnastics (balancing, rolling and vaulting)
+- Track events (sprints, relays and middle-distance running)
+- Field events (long jump, high jump and shot put)
+- Warm-up, cool-down and injury prevention
+- Ball games (football, netball and volleyball skills)
+- Passing, dribbling, shooting and defending techniques
+- Rules and officiating in team sports
+- Modified mini-games and tournaments
+- Racket and bat games (rounders, table tennis and badminton basics)
+- Swimming and water safety (where facilities exist)
+- Endurance, agility and coordination drills
+- Leadership and sportsmanship
+- Still-life and nature drawing
+- Shading techniques (hatching, cross-hatching, stippling)
+- Colour mixing and painting landscapes
+- Lettering and poster design
+- Sculpture and modelling (clay, papier-mâché and wire)
+- Basketry, weaving and mat making
+- Printmaking and pattern design
+- Tie-and-dye and batik basics
+- Woodwork, metalwork and leatherwork basics
+- Making functional household and school items
+- Recycling waste materials into useful crafts
+- Exhibition and entrepreneurship in art and crafts
